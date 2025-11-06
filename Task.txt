@@ -1,0 +1,22 @@
+Interface&Abstraction
+-----------
+1.Library System
+Uses a common framework Interface Library to enforce a common behaviour (calculateFine()) among different classes like ReferenceBooks,Novels,Periodicals etc.
+
+2.Sorting
+Creates an interface Sorting that will be implemented by different classes that uses different sorting algorithms
+
+3.Flight Management that uses an Abstract class Flight ,extended by classes of different airlines giving the details of all the flights at an Airport
+
+
+Inheritance
+-----------
+1.Hospital Records Management
+2.Booking system-For Different Modes of transportation
+3.Vehicle Parking management(For different types of vehicles)
+
+Collections
+-----------
+1.Inventory System Using List and Set
+2.Unique words in a paragraph using Set.
+3.Queue using Linkedlist
